@@ -2,10 +2,10 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'naveen04jan/my-python-app3'
+        DOCKER_IMAGE = 'tomcat-web-app'
         IMAGE_TAG = 'latest'
-        CONTAINER_NAME = 'my-python-container'
-        APP_PORT = '5000'
+        CONTAINER_NAME = 'my-tomcat-container'
+        APP_PORT = '8080'
     }
 
     stages {
